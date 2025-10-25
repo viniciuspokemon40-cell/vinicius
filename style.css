@@ -1,0 +1,115 @@
+/* ===== ESTILO GERAL ===== */
+body {
+  background-image: url('R.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Poppins', sans-serif;
+  color: #ffffff;
+  text-align: center;
+  background-color: #0a0a0a;
+}
+
+/* ===== NAV ===== */
+nav {
+  position: absolute;
+  top: 20px;
+  display: flex;
+  gap: 30px;
+}
+
+nav a {
+    display: flex;
+  color: #00bfff;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  text-align: center;
+}
+
+nav a:hover {
+  color: #ffffff;
+  text-shadow: 0 0 10px #00bfff;
+}
+
+/* ===== IMAGEM ===== */
+img {
+  border-radius: 50%;
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  box-shadow: 0 0 20px rgba(0, 191, 255, 0.4);
+  margin-bottom: 20px;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 30px rgba(0, 191, 255, 0.7);
+}
+
+/* ===== TEXTO ===== */
+h1 {
+  color: #ff4d6d;
+  font-size: 2.2rem;
+  text-shadow: 0 0 15px rgba(255, 77, 109, 0.7);
+  margin: 15px 0 10px;
+}
+
+p {
+  color: #b3e5fc;
+  font-size: 1.1rem;
+  text-shadow: 0 0 10px rgba(0, 191, 255, 0.6);
+  max-width: 600px;
+  margin-bottom: 20px;
+}
+
+/* ===== BOTÕES ===== */
+button {
+  background: linear-gradient(45deg, #00bfff, #1f6feb);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  margin: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 10px rgba(0, 191, 255, 0.3);
+}
+
+button:hover {
+  transform: scale(1.08);
+  box-shadow: 0 0 20px rgba(0, 191, 255, 0.7);
+}
+
+/* ===== ANIMAÇÃO SUAVE DE ENTRADA ===== */
+body, img, h1, p, button, nav {
+  opacity: 0;
+  animation: fadeIn 1.5s ease forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.login{
+    flex-direction: left;
+    text-align: end;
+}
